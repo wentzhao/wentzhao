@@ -43,7 +43,7 @@
   <br>
 
   <a href="https://github.com/wentzhao">
-    <img src="https://github-readme-stats.vercel.app/api?username=wentzhao&show_icons=true&include_all_commits=true&count_private=true&theme=radical&custom_title=wentzhao%20(wentaozhao)&cache_seconds=1" alt="GitHub 统计" />
+    <img src="https://raw.githubusercontent.com/wentzhao/wentzhao/main/assets/profile-card.svg" alt="GitHub profile" />
   </a>
 </div>
 
